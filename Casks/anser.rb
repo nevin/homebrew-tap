@@ -1,6 +1,6 @@
 cask "anser" do
-  version "6.2.28"
-  sha256 "215799401fc13348d5ed886851d5d3f6d15a5f6be51e3c617ef791ce4f180c2f"
+  version "6.2.29"
+  sha256 "e3aaa77d267f2f8bf7ab17d2ad1b72bd89624e4d3543e6c7149dea3c5fb3e852"
 
   url "https://github.com/nevin/anser/releases/download/v#{version}/Anser-#{version}.dmg"
   name "Anser"
